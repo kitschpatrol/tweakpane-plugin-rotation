@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [0.2.1-fork.3] - 2026-12-03
+
+### Documentation
+
+- Update the contribution guide to explain how chagent maintains the changelog and remove the specific mention of AI-generated pull requests.
+- Document the TypeScript overrides for the ES2022 browser build and Vite’s `?inline` style imports.
+
+### Maintenance
+
+- Update the pinned pnpm version to 12.25.1.
+- Add `.claude/skills` to pnpm’s workspace skill directories.
+- Update `@kitschpatrol/shared-config` and the SCSS lint preset for Stylelint 18 and adopt the shared CSpell and Knip defaults. Refresh Vite, Vitest, Sass and chagent, with a pnpm minimum release age exemption for chagent 0.9.0.
+- Refresh the pinned GitHub Actions for Node.js setup, dependency updates, releases, repository metadata and fork maintenance.
+
 ## [0.2.1-fork.2] - 2026-11-11
 
 ### Added
@@ -140,3 +156,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.2.1-beta.2]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-beta.1...0.2.1-beta.2
 [0.2.1-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-beta.2...0.2.1-fork.1
 [0.2.1-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-fork.1...0.2.1-fork.2
+[0.2.1-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-fork.2...0.2.1-fork.3
