@@ -1,17 +1,10 @@
 import type { Vector3 } from './vector3'
 
 export class PointProjector {
-	public aspect: number
-	public fov: number
-	public offset: [number, number, number]
-	public viewport: [number, number, number, number]
-
-	public constructor() {
-		this.offset = [0, 0, -5]
-		this.fov = 30
-		this.aspect = 1
-		this.viewport = [0, 0, 1, 1]
-	}
+	public aspect = 1
+	public fov = 30
+	public offset: [number, number, number] = [0, 0, -5]
+	public viewport: [number, number, number, number] = [0, 0, 1, 1]
 
 	public project(v: Vector3): [number, number] {
 		const vcx = (this.viewport[0] + this.viewport[2]) * 0.5
