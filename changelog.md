@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [0.2.1-fork.4] - 2027-01-02
+
+### Maintenance
+
+- Update the pinned pnpm version to 12.31.0 and migrate the ESLint, Vite and Vitest peer dependency exceptions from `peerDependencyRules` to `:peer` overrides.
+- Refresh tsdown, `@tsdown/css`, Vite, Sass, `@kitschpatrol/shared-config` and chagent, with a pnpm minimum release age exemption for chagent 0.11.1.
+- Add pnpm overrides to use `glob` 15 in the npm and unified tooling and allow emnapi 2.0.0-rc.2 for Tombit’s optional WebAssembly binding. Update the CSpell dictionary accordingly.
+- Use class field initializers in `PointProjector` and infer the exported `css` type from Vite’s `?inline` import to satisfy the updated lint rules.
+- Refresh the pinned GitHub Actions for fork maintenance, dependency updates and release notes.
+- Use `git merge-base --is-ancestor` to verify that release tags are on the default branch before creating a GitHub release.
+- Update the copyright year for fork modifications to 2027.
+
 ## [0.2.1-fork.3] - 2026-12-03
 
 ### Documentation
@@ -157,3 +169,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [0.2.1-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-beta.2...0.2.1-fork.1
 [0.2.1-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-fork.1...0.2.1-fork.2
 [0.2.1-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-fork.2...0.2.1-fork.3
+[0.2.1-fork.4]: https://github.com/kitschpatrol/tweakpane-plugin-rotation/compare/0.2.1-fork.3...0.2.1-fork.4
