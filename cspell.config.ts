@@ -20,6 +20,7 @@ export default cspellConfig({
 		'labelcirclez',
 		'labeltext',
 		'linearstep',
+		'napi',
 		'popv',
 		'reunit',
 		'rotationgizmo',
@@ -27,6 +28,7 @@ export default cspellConfig({
 		'rotationswatch',
 		'rotationswatchv',
 		'rotationv',
+		'tombit',
 		'txtv',
 	],
 })

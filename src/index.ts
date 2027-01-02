@@ -5,7 +5,9 @@ import pluginCss from './styles/plugin.scss?inline'
 
 export const id = 'rotation'
 
-export const css: string = pluginCss
+// Re-exporting from the `?inline` module makes the bundled declarations import a nonexistent chunk.
+// eslint-disable-next-line unicorn/prefer-export-from
+export const css = pluginCss
 
 export const plugins: TpPlugin[] = [RotationInputPluginEuler, RotationInputPluginQuaternion]
 
